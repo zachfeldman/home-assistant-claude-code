@@ -1,3 +1,6 @@
+## 1.13.4
+- **Fixed Opus 5.5 failing with "Claude Code 2.1.237 does not support this model; version 2.1.280 or newer is required."** Updated the Claude Code engine (Agent SDK 0.3.341, from 0.3.237), which bundles Claude Code 2.1.341
+
 ## 1.13.3
 - **Model dropdown updated to the current models:** Opus 5.5 (default), Fable 5.1, Sonnet 5.5 and Haiku 5.5. A previously chosen older model (e.g. Opus 5) stays selected until you change it, and still shows with its friendly name
 - The `ha-suggestions` subagent now runs on Sonnet 5.5
