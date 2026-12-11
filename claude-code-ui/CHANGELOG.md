@@ -1,3 +1,7 @@
+## 1.13.3
+- **Model dropdown updated to the current models:** Opus 5.5 (default), Fable 5.1, Sonnet 5.5 and Haiku 5.5. A previously chosen older model (e.g. Opus 5) stays selected until you change it, and still shows with its friendly name
+- The `ha-suggestions` subagent now runs on Sonnet 5.5
+
 ## 1.13.2
 - **Reasoning effort now defaults to Medium** instead of the model's own default (high). Every turn's hidden reasoning counts against usage, and most Home Assistant tasks don't need high. The Settings dropdown shows **Medium (default)**; pick **High** (or above) for the hard ones. The server applies medium whenever no level is sent — older cached tabs and auto-continue resumes included — and a previously stored "Default" choice now means medium
 - Auto-continue state is now saved atomically (write, then rename), so a restart or read mid-save can't see a half-written file

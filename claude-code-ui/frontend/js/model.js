@@ -9,6 +9,10 @@ import { modelSelect } from './dom.js';
 // older ids so a stored choice — or a model the SDK reports back — still renders
 // with a friendly name via ensureModelOption() instead of a raw id string.
 export const MODEL_LABELS = {
+  'claude-opus-5-5': 'Opus 5.5',
+  'claude-fable-5-1': 'Fable 5.1',
+  'claude-sonnet-5-5': 'Sonnet 5.5',
+  'claude-haiku-5-5': 'Haiku 5.5',
   'claude-opus-5': 'Opus 5',
   'claude-sonnet-5': 'Sonnet 5',
   'claude-haiku-4-5-20251001': 'Haiku 4.5',
